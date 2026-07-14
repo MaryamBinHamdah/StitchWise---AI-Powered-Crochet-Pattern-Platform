@@ -81,6 +81,19 @@ The following table outlines our projected revenue growth over the first five ye
 
 ---
 
+## 👥 The Team
+
+This project was a successful collaboration between a dedicated team of four:
+
+*   **Meera Anas Alattar** — Chief Executive Officer (CEO)
+*   **Maryam Ali Abdulla Al Ali** — Chief Marketing Officer (CMO)
+*   **Nujoud Omar Alhouti** — Chief Operating Officer (COO)
+*   **Meera Mohammed Almuslahi** — Chief Financial Officer (CFO)
+
+Our collective effort and effective communication were key to overcoming the complexities of this project.
+
+---
+
 ## 👩‍💻 My Role & Key Learnings
 
 As the **Chief Marketing Officer (CMO)**, I was responsible for the strategic growth and brand identity of StitchWise. My key contributions included:
@@ -100,9 +113,8 @@ As the **Chief Marketing Officer (CMO)**, I was responsible for the strategic gr
 
 ## 📄 Project Documentation
 
-* [View Full Project Report (PDF)](StitchWise_BUS2403_Project3.pdf)
-* [View Financial Projections (Excel)](StitchWise_BUS2403_Project3_Cashflowprojection.xlsx)
-
+* [View Full Project Report (PDF)](StitchWise-Report.docx/StitchWise-Report.pdf)
+* [View Financial Projections (Excel)](<StitchWise_Cashflow projection.xlsx>)
 ---
 
 ## 🖼️ Screenshots
