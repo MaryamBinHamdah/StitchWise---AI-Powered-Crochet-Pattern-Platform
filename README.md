@@ -107,7 +107,7 @@ As the **Chief Marketing Officer (CMO)**, I was responsible for the strategic gr
 
 ## 🖼️ Screenshots
 
-**Sceens from our app**
+**Screens from our app**
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/fc9be707-12f3-4137-8fa1-25aec9911868" />
 
